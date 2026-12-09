@@ -1060,3 +1060,98 @@ body.media-page main.page-content section.content-section .card-grid.three artic
   font-size: 9px;
   line-height: 1.4;
 }
+/* ==========================================
+   DEVELOPMENT TRACKING SECTION
+========================================== */
+
+.tracking-section {
+  align-items: start;
+}
+
+.tracking-content {
+  min-width: 0;
+}
+
+.tracking-content h2 {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-bottom: 12px;
+}
+
+.tracking-description {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* Progress items */
+
+.tracking-item {
+  padding: 0 0 14px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tracking-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+  font-size: .78rem;
+}
+
+.tracking-label strong:last-child {
+  color: var(--orange);
+}
+
+/* HTML progress bar */
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #dedbd1;
+}
+
+.progress-fill {
+  width: 60%;
+  height: 100%;
+  background: var(--orange);
+}
+
+/* Confidence segmented bar */
+
+.confidence-track {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.confidence-track span {
+  height: 8px;
+  background: #dedbd1;
+}
+
+.confidence-track span.filled {
+  background: var(--orange);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .tracking-content h2 {
+    font-size: 2rem;
+  }
+
+  .tracking-label {
+    font-size: .7rem;
+  }
+
+  .confidence-track {
+    gap: 4px;
+  }
+}
